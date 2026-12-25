@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UI Kit reutilizable para un sistema de control de rescates y adopciones animales.">
+  <title>UI Kit | Rescate y Adopción Animal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="#" aria-label="Huellitas, página de inicio">
+        <span class="brand-mark" aria-hidden="true">♥</span>
+        <span>Huellitas<span class="brand-subtitle">Rescate y adopción</span></span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#componentes">Componentes</a>
+        <a href="#casos">Casos de rescate</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div>
+          <span class="eyebrow">Biblioteca de componentes · UI Kit</span>
+          <h1>Una segunda oportunidad<br>comienza con <span>cuidado.</span></h1>
+          <p>Componentes visuales reutilizables para organizar rescates, dar seguimiento a casos y conectar animales con hogares responsables.</p>
+          <div class="button-group">
+            <a class="btn btn-primary" href="#componentes">Explorar componentes</a>
+            <a class="btn btn-secondary" href="#casos">Ver casos</a>
+          </div>
+        </div>
+        <div class="hero-illustration" role="img" aria-label="Ilustración decorativa de una huella de animal">
+          <span aria-hidden="true">🐾</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="componentes">
+      <div class="section-heading">
+        <span class="eyebrow">01 · Sistema visual</span>
+        <h2>Componentes de interfaz</h2>
+        <p>Elementos consistentes, accesibles y listos para reutilizar.</p>
+      </div>
+
+      <div class="component-grid">
+        <article class="panel">
+          <h3>Botones</h3>
+          <p class="muted">Acciones principales, secundarias y destructivas.</p>
+          <div class="button-group">
+            <button class="btn btn-primary" type="button">Registrar rescate</button>
+            <button class="btn btn-secondary" type="button">Cancelar</button>
+            <button class="btn btn-danger" type="button">Eliminar caso</button>
+          </div>
+          <p class="helper">Prueba los estados hover y focus usando el mouse o la tecla Tab.</p>
+        </article>
+
+        <article class="panel">
+          <h3>Campos de formulario</h3>
+          <form class="demo-form" action="#" method="get">
+            <div class="form-group">
+              <label for="animal-name">Nombre del animal</label>
+              <input id="animal-name" name="animal-name" type="text" placeholder="Ej. Luna" autocomplete="off">
+            </div>
+            <div class="form-group">
+              <label for="animal-type">Tipo de animal</label>
+              <select id="animal-type" name="animal-type">
+                <option value="">Seleccione una opción</option>
+                <option value="perro">Perro</option>
+                <option value="gato">Gato</option>
+                <option value="otro">Otro</option>
+              </select>
+            </div>
+            <button class="btn btn-primary" type="submit">Guardar información</button>
+          </form>
+        </article>
+      </div>
+
+      <article class="panel badges-panel">
+        <h3>Badges de urgencia y estado</h3>
+        <p class="muted">Las etiquetas permiten reconocer rápidamente la prioridad de cada caso.</p>
+        <div class="badge-row" aria-label="Ejemplos de niveles de urgencia">
+          <span class="badge badge-high">Urgencia alta</span>
+          <span class="badge badge-medium">Urgencia media</span>
+          <span class="badge badge-low">Urgencia baja</span>
+          <span class="badge badge-success">Adoptado</span>
+          <span class="badge badge-neutral">En evaluación</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="section section-soft" id="casos">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">02 · Aplicación de componentes</span>
+          <h2>Casos de rescate recientes</h2>
+          <p>Ejemplo de tarjetas para mostrar información resumida de animales.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="animal-card">
+            <div class="animal-visual animal-visual-one" role="img" aria-label="Perro ilustrado">🐶</div>
+            <div class="animal-card-body">
+              <div class="card-topline"><span class="badge badge-high">Urgencia alta</span><span class="case-id">#RS-024</span></div>
+              <h3>Max</h3>
+              <p class="animal-meta">Perro · 2 años · Macho</p>
+              <p>Encontrado con una lesión en una de sus patas. Necesita valoración veterinaria.</p>
+              <div class="card-footer"><span class="status-dot status-open"></span> Requiere atención
+                <button class="btn btn-secondary btn-small" type="button" aria-label="Ver detalles del caso de Max">Ver detalles</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="animal-card">
+            <div class="animal-visual animal-visual-two" role="img" aria-label="Gato ilustrado">🐱</div>
+            <div class="animal-card-body">
+              <div class="card-topline"><span class="badge badge-medium">Urgencia media</span><span class="case-id">#RS-025</span></div>
+              <h3>Mía</h3>
+              <p class="animal-meta">Gata · 8 meses · Hembra</p>
+              <p>Rescatada en un parque. Se encuentra estable y está en observación.</p>
+              <div class="card-footer"><span class="status-dot status-review"></span> En observación
+                <button class="btn btn-secondary btn-small" type="button" aria-label="Ver detalles del caso de Mía">Ver detalles</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="animal-card">
+            <div class="animal-visual animal-visual-three" role="img" aria-label="Perro pequeño ilustrado">🐕</div>
+            <div class="animal-card-body">
+              <div class="card-topline"><span class="badge badge-low">Urgencia baja</span><span class="case-id">#RS-026</span></div>
+              <h3>Toby</h3>
+              <p class="animal-meta">Perro · 4 años · Macho</p>
+              <p>Recuperado y vacunado. Está listo para iniciar su proceso de adopción.</p>
+              <div class="card-footer"><span class="status-dot status-ready"></span> Disponible
+                <button class="btn btn-secondary btn-small" type="button" aria-label="Ver detalles del caso de Toby">Ver detalles</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="contacto">
+      <div class="callout">
+        <div><span class="eyebrow">03 · Reutilización</span><h2>Componentes listos para crecer.</h2>
+          <p>Utiliza las clases del archivo <code>style.css</code> en nuevas pantallas del sistema y mantén una experiencia visual uniforme.</p>
+        </div>
+        <a class="btn btn-primary" href="#componentes">Volver al UI Kit</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content"><span>♥ Huellitas · UI Kit académico</span><span>Diseñado con HTML5 y CSS3 puro.</span></div>
+  </footer>
+</body>
+</html>
