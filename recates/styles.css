@@ -163,3 +163,25 @@ footer {
     main {
         padding: 10px;
     }
+}
+    /* Media Query para Tablet */
+@media (max-width: 768px) {
+    body {
+        font-size: 15px;
+    }
+
+    header, nav, .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card, .tarjeta, section {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
